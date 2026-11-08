@@ -1,0 +1,46 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/Fabiano2503/astra-cloudstream/refs/heads/builds/Anime-JL.cs3",
+    "status": 1,
+    "version": 3,
+    "name": "Anime-JL",
+    "internalName": "Anime-JL",
+    "authors": [
+      "Fabiano2503"
+    ],
+    "description": "Anime-JL",
+    "fileSize": 25409,
+    "repositoryUrl": "https://github.com/Fabiano2503/astra-cloudstream",
+    "language": "es-419",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anime-jl.net&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-c2f4ed066f49356613c09618f9e989178ea45c5c6c390172ed40f22b6c2cfd57"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Fabiano2503/astra-cloudstream/refs/heads/builds/AnimeAV1.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "AnimeAV1",
+    "internalName": "AnimeAV1",
+    "authors": [
+      "Fabiano2503"
+    ],
+    "description": "Disfruta de los últimos episodios y animes agregados en HD y Sub Español. Miles de series, películas y OVAs disponibles para ver.",
+    "fileSize": 30036,
+    "repositoryUrl": "https://github.com/Fabiano2503/astra-cloudstream",
+    "language": "es-419",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=animeav1.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-caba8327e8e2981f3defad9153f91c2b3f81c551a2a31be70e791ede639bcbd6"
+  }
+]
