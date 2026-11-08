@@ -1,0 +1,46 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/Fabiano2503/astra-cloudstream/refs/heads/builds/Anime-JL.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "Anime-JL",
+    "internalName": "Anime-JL",
+    "authors": [
+      "Fabiano2503"
+    ],
+    "description": "Anime con subtítulos y doblaje en español.",
+    "fileSize": 111912,
+    "repositoryUrl": "https://github.com/Fabiano2503/astra-cloudstream",
+    "language": "es-419",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anime-jl.net&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-05130b6a89103858618d405ba03996e6936c593f4967c61525d802d2831a635c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Fabiano2503/astra-cloudstream/refs/heads/builds/AnimeAV1.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "AnimeAV1",
+    "internalName": "AnimeAV1",
+    "authors": [
+      "Fabiano2503"
+    ],
+    "description": "Anime con subtítulos y doblaje en español latinoamericano.",
+    "fileSize": 107328,
+    "repositoryUrl": "https://github.com/Fabiano2503/astra-cloudstream",
+    "language": "es-419",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=animeav1.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-1f877bcc7c14e3120a0a12538f5e4d2c9c9efc5b44b1b2351984398c649922bf"
+  }
+]
